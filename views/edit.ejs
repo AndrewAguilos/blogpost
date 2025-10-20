@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Post</title>
+</head>
+<body>
+    <h1>Edit Post</h1>
+    <form action="/edit/<%= post.id %>" method="POST">
+        <input type="text" name="postTitle" value="<%= post.title %>" required><br>
+        <textarea name="postBody" rows="5" required><%= post.content %></textarea><br>
+        <button type="submit">Update Post</button>
+    </form>
+    <a href="/">Back to Home</a>
+</body>
+</html>
